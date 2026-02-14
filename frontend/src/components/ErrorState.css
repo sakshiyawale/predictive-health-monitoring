@@ -1,0 +1,18 @@
+.error-state {
+  text-align: center;
+  padding: var(--space-8);
+  background: var(--surface);
+  border: 1px solid var(--danger);
+  border-radius: var(--radius);
+}
+
+.error-state__icon {
+  font-size: 2rem;
+  color: var(--danger);
+  margin-bottom: var(--space-3);
+}
+
+.error-state__message {
+  margin: 0 0 var(--space-5);
+  color: var(--text-secondary);
+}

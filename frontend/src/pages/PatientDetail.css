@@ -1,0 +1,56 @@
+.patient-detail-page .page-header--row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.patient-detail__back {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.patient-detail__back:hover {
+  text-decoration: underline;
+}
+
+.patient-detail__section {
+  margin-bottom: 1.5rem;
+}
+
+.patient-detail__section h2 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.patient-detail__chart {
+  height: 200px;
+  min-width: 0;
+}
+
+.patient-detail__explanation {
+  margin-bottom: 1rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.patient-detail__alerts {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.patient-detail__alerts li {
+  margin: 0;
+}
+
+.muted {
+  color: var(--muted);
+  margin: 0;
+}
